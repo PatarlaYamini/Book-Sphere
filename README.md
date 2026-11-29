@@ -1,3 +1,6 @@
+## Application Screenshot
+
+![Book Sphere Homepage](booksphere_homepage.png)
 # 📚 Book Sphere – Book Store Management System
 
 Book Sphere is a web-based Book Store Management System developed using Python Flask. It helps automate bookstore operations, including book inventory management, customer orders, billing, stock monitoring, and sales reporting.
